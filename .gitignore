@@ -1,0 +1,39 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Source datasets and local databases
+data/
+*.csv
+*.jsonl
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+
+# Local configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Video files
+*.mp4
+*.mov
+*.avi
