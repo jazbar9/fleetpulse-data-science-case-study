@@ -146,7 +146,7 @@ The objective was not to maximize model complexity, but to identify an appropria
 
 ### Calibration by Corridor and Fleet Ownership
 
-![Model Calibration Comparison](images/visualizations/model_calibration_comparison.png)
+![Model Calibration Comparison](images/model_calibration_comparison.png)
 
 The rolling 60-day baseline demonstrated smaller calibration
 gaps across most corridor and fleet ownership combinations,
